@@ -11519,234 +11519,234 @@ data_jogo,fixture_id,liga,time_casa,time_fora,mercado,linha,prob_over,odd_justa,
 2026-11-27,7359,Brasileirão Serie A,Fluminense,Cruzeiro,chutes_gol,7.5,90.7,1.103,13.69,9.0,1.0
 2026-11-27,7359,Brasileirão Serie A,Fluminense,Cruzeiro,chutes_gol,8.5,85.6,1.168,13.69,9.0,1.0
 2026-11-27,7359,Brasileirão Serie A,Fluminense,Cruzeiro,chutes_gol,9.5,79.4,1.259,13.69,9.0,0.0
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,7.5,74.6,1.34,10.67,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,8.5,65.8,1.52,10.67,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,9.5,56.5,1.769,10.67,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,10.5,47.4,2.111,10.67,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,18.5,52.8,1.892,19.58,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,20.5,40.6,2.466,19.58,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,22.5,29.6,3.379,19.58,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,24.5,20.5,4.866,19.58,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,6.5,59.5,1.68,7.59,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,7.5,47.2,2.116,7.59,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,8.5,35.9,2.787,7.59,,
-2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,9.5,26.1,3.828,7.59,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,7.5,70.5,1.419,10.08,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,8.5,61.0,1.64,10.08,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,9.5,51.3,1.948,10.08,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,10.5,42.1,2.377,10.08,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,18.5,79.5,1.258,25.54,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,20.5,70.2,1.425,25.54,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,22.5,59.7,1.675,25.54,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,24.5,48.9,2.046,25.54,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,6.5,70.1,1.427,8.63,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,7.5,58.9,1.697,8.63,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,8.5,47.6,2.099,8.63,,
-2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,9.5,37.1,2.696,8.63,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,7.5,90.3,1.107,14.22,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,8.5,85.5,1.169,14.22,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,9.5,79.8,1.253,14.22,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,10.5,73.2,1.366,14.22,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,18.5,93.2,1.073,32.98,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,20.5,88.6,1.129,32.98,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,22.5,82.4,1.213,32.98,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,24.5,74.7,1.339,32.98,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,6.5,97.9,1.021,16.52,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,7.5,96.2,1.04,16.52,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,8.5,93.7,1.068,16.52,,
-2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,9.5,90.2,1.108,16.52,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,7.5,70.4,1.421,10.07,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,8.5,60.9,1.643,10.07,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,9.5,51.2,1.953,10.07,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,10.5,41.9,2.385,10.07,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,7.5,72.6,1.378,10.37,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,8.5,63.4,1.578,10.37,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,9.5,53.9,1.855,10.37,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,10.5,44.7,2.238,10.37,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,18.5,96.8,1.033,38.41,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,20.5,94.2,1.062,38.41,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,22.5,90.3,1.108,38.41,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,24.5,84.9,1.178,38.41,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,6.5,88.8,1.127,11.65,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,7.5,82.4,1.213,11.65,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,8.5,74.7,1.338,11.65,,
-2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,9.5,66.0,1.514,11.65,,
-2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,7.5,38.3,2.612,6.87,,
-2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,8.5,28.0,3.567,6.87,,
-2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,9.5,19.8,5.06,6.87,,
-2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,10.5,13.5,7.436,6.87,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes,18.5,70.4,1.42,23.04,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes,20.5,59.3,1.685,23.04,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes,22.5,47.9,2.087,23.04,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes,24.5,37.1,2.698,23.04,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,6.5,78.3,1.276,9.66,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,7.5,68.8,1.454,9.66,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,8.5,58.4,1.712,9.66,,
-2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,9.5,48.0,2.085,9.66,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,7.5,88.1,1.135,13.49,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,8.5,82.6,1.21,13.49,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,9.5,76.1,1.314,13.49,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,10.5,68.9,1.451,13.49,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,18.5,97.2,1.029,39.39,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,20.5,94.8,1.055,39.39,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,22.5,91.2,1.096,39.39,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,24.5,86.2,1.16,39.39,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,6.5,98.3,1.017,17.18,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,7.5,96.9,1.032,17.18,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,8.5,94.8,1.055,17.18,,
-2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,9.5,91.8,1.089,17.18,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,7.5,73.7,1.357,10.53,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,8.5,64.7,1.546,10.53,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,9.5,55.3,1.807,10.53,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,10.5,46.1,2.168,10.53,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,18.5,73.0,1.37,23.67,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,20.5,62.3,1.605,23.67,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,22.5,51.1,1.958,23.67,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,24.5,40.1,2.491,23.67,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,6.5,85.4,1.171,10.87,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,7.5,77.9,1.284,10.87,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,8.5,69.1,1.448,10.87,,
-2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,9.5,59.5,1.68,10.87,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,7.5,3.4,29.536,3.27,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,8.5,1.5,64.813,3.27,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,9.5,0.7,149.432,3.27,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,10.5,0.3,359.843,3.27,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,18.5,7.0,14.198,11.59,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,20.5,3.4,29.279,11.59,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,22.5,1.6,64.475,11.59,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,24.5,0.7,150.813,11.59,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,6.5,0.2,584.824,1.49,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,7.5,0.0,2461.643,1.49,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,8.5,0.0,11132.544,1.49,,
-2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,9.5,0.0,53575.585,1.49,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,7.5,54.3,1.842,8.28,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,8.5,43.5,2.3,8.28,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,9.5,33.7,2.969,8.28,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,10.5,25.3,3.955,8.28,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,18.5,88.0,1.137,29.09,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,20.5,81.1,1.232,29.09,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,22.5,72.7,1.375,29.09,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,24.5,63.1,1.584,29.09,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,6.5,75.4,1.326,9.26,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,7.5,65.2,1.534,9.26,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,8.5,54.4,1.839,9.26,,
-2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,9.5,43.8,2.283,9.26,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,7.5,57.7,1.733,8.62,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,8.5,47.0,2.127,8.62,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,9.5,37.1,2.697,8.62,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,10.5,28.4,3.526,8.62,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,18.5,95.6,1.046,36.07,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,20.5,92.3,1.084,36.07,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,22.5,87.5,1.143,36.07,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,24.5,81.2,1.232,36.07,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,6.5,80.9,1.235,10.06,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,7.5,72.0,1.388,10.06,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,8.5,62.1,1.61,10.06,,
-2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,9.5,51.9,1.926,10.06,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,7.5,20.9,4.785,5.4,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,8.5,13.4,7.48,5.4,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,9.5,8.2,12.208,5.4,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,10.5,4.8,20.713,5.4,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,18.5,58.8,1.7,20.64,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,20.5,46.6,2.144,20.64,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,22.5,35.3,2.836,20.64,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,24.5,25.4,3.934,20.64,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,6.5,12.5,7.984,3.93,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,7.5,6.6,15.09,3.93,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,8.5,3.3,30.359,3.93,,
-2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,9.5,1.6,64.564,3.93,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,7.5,72.6,1.377,10.38,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,8.5,63.5,1.576,10.38,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,9.5,54.0,1.852,10.38,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,10.5,44.8,2.233,10.38,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,18.5,56.8,1.761,20.26,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,20.5,44.5,2.246,20.26,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,22.5,33.3,3.007,20.26,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,24.5,23.7,4.224,20.26,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,6.5,36.8,2.716,5.82,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,7.5,25.3,3.952,5.82,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,8.5,16.5,6.065,5.82,,
-2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,9.5,10.2,9.775,5.82,,
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,7.5,74.6,1.34,10.67,15.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,8.5,65.8,1.52,10.67,15.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,9.5,56.5,1.769,10.67,15.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,escanteios,10.5,47.4,2.111,10.67,15.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,18.5,52.8,1.892,19.58,27.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,20.5,40.6,2.466,19.58,27.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,22.5,29.6,3.379,19.58,27.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes,24.5,20.5,4.866,19.58,27.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,6.5,59.5,1.68,7.59,11.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,7.5,47.2,2.116,7.59,11.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,8.5,35.9,2.787,7.59,11.0,1.0
+2026-11-28,602735,2. Bundesliga,SG Dynamo Dresden,FC St. Pauli,chutes_gol,9.5,26.1,3.828,7.59,11.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,7.5,70.5,1.419,10.08,9.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,8.5,61.0,1.64,10.08,9.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,9.5,51.3,1.948,10.08,9.0,0.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,escanteios,10.5,42.1,2.377,10.08,9.0,0.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,18.5,79.5,1.258,25.54,26.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,20.5,70.2,1.425,25.54,26.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,22.5,59.7,1.675,25.54,26.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes,24.5,48.9,2.046,25.54,26.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,6.5,70.1,1.427,8.63,11.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,7.5,58.9,1.697,8.63,11.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,8.5,47.6,2.099,8.63,11.0,1.0
+2026-11-28,602734,2. Bundesliga,Holstein Kiel,1. FC Kaiserslautern,chutes_gol,9.5,37.1,2.696,8.63,11.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,7.5,90.3,1.107,14.22,8.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,8.5,85.5,1.169,14.22,8.0,0.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,9.5,79.8,1.253,14.22,8.0,0.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,escanteios,10.5,73.2,1.366,14.22,8.0,0.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,18.5,93.2,1.073,32.98,41.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,20.5,88.6,1.129,32.98,41.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,22.5,82.4,1.213,32.98,41.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes,24.5,74.7,1.339,32.98,41.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,6.5,97.9,1.021,16.52,10.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,7.5,96.2,1.04,16.52,10.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,8.5,93.7,1.068,16.52,10.0,1.0
+2026-11-28,602733,2. Bundesliga,Hertha BSC,Karlsruher SC,chutes_gol,9.5,90.2,1.108,16.52,10.0,1.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655388,Coupe de France,FC 2 Rives,FC Versailles 78,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655386,Coupe de France,Olympique Charleville Prix Ardenne Metropole,Stade de Reims,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,7.5,70.4,1.421,10.07,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,8.5,60.9,1.643,10.07,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,9.5,51.2,1.953,10.07,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,escanteios,10.5,41.9,2.385,10.07,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655415,Coupe de France,Tremblay FC,Red Star FC,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,7.5,72.6,1.378,10.37,11.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,8.5,63.4,1.578,10.37,11.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,9.5,53.9,1.855,10.37,11.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,escanteios,10.5,44.7,2.238,10.37,11.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,18.5,96.8,1.033,38.41,27.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,20.5,94.2,1.062,38.41,27.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,22.5,90.3,1.108,38.41,27.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes,24.5,84.9,1.178,38.41,27.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,6.5,88.8,1.127,11.65,9.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,7.5,82.4,1.213,11.65,9.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,8.5,74.7,1.338,11.65,9.0,1.0
+2026-11-28,213656,La Liga,Real Betis,Rayo Vallecano,chutes_gol,9.5,66.0,1.514,11.65,9.0,0.0
+2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,7.5,38.3,2.612,6.87,15.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,8.5,28.0,3.567,6.87,15.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,9.5,19.8,5.06,6.87,15.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,escanteios,10.5,13.5,7.436,6.87,15.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes,18.5,70.4,1.42,23.04,36.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes,20.5,59.3,1.685,23.04,36.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes,22.5,47.9,2.087,23.04,36.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes,24.5,37.1,2.698,23.04,36.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,6.5,78.3,1.276,9.66,14.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,7.5,68.8,1.454,9.66,14.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,8.5,58.4,1.712,9.66,14.0,1.0
+2026-11-28,210180,Serie A,Frosinone,Parma,chutes_gol,9.5,48.0,2.085,9.66,14.0,1.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655400,Coupe de France,SAS Épinal,Amiens SC,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655398,Coupe de France,CA Pontarlier,Siroco Les Abymes,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,7.5,88.1,1.135,13.49,8.0,1.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,8.5,82.6,1.21,13.49,8.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,9.5,76.1,1.314,13.49,8.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,escanteios,10.5,68.9,1.451,13.49,8.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,18.5,97.2,1.029,39.39,20.0,1.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,20.5,94.8,1.055,39.39,20.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,22.5,91.2,1.096,39.39,20.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes,24.5,86.2,1.16,39.39,20.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,6.5,98.3,1.017,17.18,3.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,7.5,96.9,1.032,17.18,3.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,8.5,94.8,1.055,17.18,3.0,0.0
+2026-11-28,213761,Bundesliga,Hamburger SV,FC Bayern München,chutes_gol,9.5,91.8,1.089,17.18,3.0,0.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,7.5,73.7,1.357,10.53,15.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,8.5,64.7,1.546,10.53,15.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,9.5,55.3,1.807,10.53,15.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,escanteios,10.5,46.1,2.168,10.53,15.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,18.5,73.0,1.37,23.67,43.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,20.5,62.3,1.605,23.67,43.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,22.5,51.1,1.958,23.67,43.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes,24.5,40.1,2.491,23.67,43.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,6.5,85.4,1.171,10.87,12.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,7.5,77.9,1.284,10.87,12.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,8.5,69.1,1.448,10.87,12.0,1.0
+2026-11-28,213758,Bundesliga,1. FC Köln,SV 07 Elversberg,chutes_gol,9.5,59.5,1.68,10.87,12.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,7.5,3.4,29.536,3.27,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,8.5,1.5,64.813,3.27,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,9.5,0.7,149.432,3.27,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,escanteios,10.5,0.3,359.843,3.27,10.0,0.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,18.5,7.0,14.198,11.59,27.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,20.5,3.4,29.279,11.59,27.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,22.5,1.6,64.475,11.59,27.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes,24.5,0.7,150.813,11.59,27.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,6.5,0.2,584.824,1.49,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,7.5,0.0,2461.643,1.49,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,8.5,0.0,11132.544,1.49,10.0,1.0
+2026-11-28,213759,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,chutes_gol,9.5,0.0,53575.585,1.49,10.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,7.5,54.3,1.842,8.28,5.0,0.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,8.5,43.5,2.3,8.28,5.0,0.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,9.5,33.7,2.969,8.28,5.0,0.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,escanteios,10.5,25.3,3.955,8.28,5.0,0.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,18.5,88.0,1.137,29.09,32.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,20.5,81.1,1.232,29.09,32.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,22.5,72.7,1.375,29.09,32.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes,24.5,63.1,1.584,29.09,32.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,6.5,75.4,1.326,9.26,14.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,7.5,65.2,1.534,9.26,14.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,8.5,54.4,1.839,9.26,14.0,1.0
+2026-11-28,213763,Bundesliga,SC Paderborn 07,FC Schalke 04,chutes_gol,9.5,43.8,2.283,9.26,14.0,1.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655399,Coupe de France,Étoile de Matoury,FC Fleury,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,7.5,57.7,1.733,8.62,10.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,8.5,47.0,2.127,8.62,10.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,9.5,37.1,2.697,8.62,10.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,escanteios,10.5,28.4,3.526,8.62,10.0,0.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,18.5,95.6,1.046,36.07,37.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,20.5,92.3,1.084,36.07,37.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,22.5,87.5,1.143,36.07,37.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes,24.5,81.2,1.232,36.07,37.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,6.5,80.9,1.235,10.06,12.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,7.5,72.0,1.388,10.06,12.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,8.5,62.1,1.61,10.06,12.0,1.0
+2026-11-28,209652,Premier League,Manchester United,Brentford,chutes_gol,9.5,51.9,1.926,10.06,12.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,7.5,20.9,4.785,5.4,12.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,8.5,13.4,7.48,5.4,12.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,9.5,8.2,12.208,5.4,12.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,escanteios,10.5,4.8,20.713,5.4,12.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,18.5,58.8,1.7,20.64,30.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,20.5,46.6,2.144,20.64,30.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,22.5,35.3,2.836,20.64,30.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes,24.5,25.4,3.934,20.64,30.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,6.5,12.5,7.984,3.93,9.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,7.5,6.6,15.09,3.93,9.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,8.5,3.3,30.359,3.93,9.0,1.0
+2026-11-28,209651,Premier League,Leeds United,Coventry City,chutes_gol,9.5,1.6,64.564,3.93,9.0,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655405,Coupe de France,Aviron Bayonnais FC,Club Franciscain,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,7.5,72.6,1.377,10.38,14.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,8.5,63.5,1.576,10.38,14.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,9.5,54.0,1.852,10.38,14.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,escanteios,10.5,44.8,2.233,10.38,14.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,18.5,56.8,1.761,20.26,33.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,20.5,44.5,2.246,20.26,33.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,22.5,33.3,3.007,20.26,33.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes,24.5,23.7,4.224,20.26,33.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,6.5,36.8,2.716,5.82,13.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,7.5,25.3,3.952,5.82,13.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,8.5,16.5,6.065,5.82,13.0,1.0
+2026-11-28,213655,La Liga,Málaga CF,Athletic Club,chutes_gol,9.5,10.2,9.775,5.82,13.0,1.0
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,escanteios,7.5,70.1,1.426,10.04,,
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,escanteios,8.5,60.6,1.65,10.04,,
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,escanteios,9.5,50.9,1.964,10.04,,
@@ -11759,531 +11759,1059 @@ data_jogo,fixture_id,liga,time_casa,time_fora,mercado,linha,prob_over,odd_justa,
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,chutes_gol,7.5,67.5,1.482,9.52,,
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,chutes_gol,8.5,57.0,1.756,9.52,,
 2026-11-28,655395,Coupe de France,ASC Biesheim,Racing Besançon,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,7.5,50.7,1.972,7.95,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,8.5,39.9,2.508,7.95,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,9.5,30.3,3.302,7.95,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,10.5,22.3,4.49,7.95,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,18.5,39.2,2.549,17.4,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,20.5,27.7,3.612,17.4,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,22.5,18.5,5.405,17.4,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,24.5,11.7,8.531,17.4,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,6.5,15.6,6.426,4.21,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,7.5,8.6,11.568,4.21,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,8.5,4.5,22.143,4.21,,
-2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,9.5,2.2,44.76,4.21,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,7.5,86.6,1.155,13.04,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,8.5,80.6,1.241,13.04,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,9.5,73.6,1.359,13.04,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,10.5,66.0,1.516,13.04,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,6.5,51.8,1.93,6.95,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,7.5,39.3,2.542,6.95,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,8.5,28.5,3.512,6.95,,
-2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,9.5,19.7,5.074,6.95,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,7.5,40.4,2.475,7.05,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,8.5,30.0,3.335,7.05,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,9.5,21.4,4.667,7.05,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,10.5,14.8,6.762,7.05,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,18.5,54.5,1.834,19.87,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,20.5,42.2,2.368,19.87,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,22.5,31.1,3.213,19.87,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,24.5,21.9,4.577,19.87,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,6.5,24.4,4.105,4.92,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,7.5,15.0,6.646,4.92,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,8.5,8.8,11.404,4.92,,
-2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,9.5,4.9,20.616,4.92,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,210184,Serie A,Torino,Lazio,escanteios,7.5,42.7,2.342,7.24,,
-2026-11-28,210184,Serie A,Torino,Lazio,escanteios,8.5,32.1,3.113,7.24,,
-2026-11-28,210184,Serie A,Torino,Lazio,escanteios,9.5,23.3,4.295,7.24,,
-2026-11-28,210184,Serie A,Torino,Lazio,escanteios,10.5,16.3,6.131,7.24,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes,18.5,64.0,1.562,21.63,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes,20.5,52.2,1.917,21.63,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes,22.5,40.6,2.461,21.63,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes,24.5,30.2,3.308,21.63,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,6.5,36.2,2.764,5.78,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,7.5,24.8,4.041,5.78,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,8.5,16.0,6.233,5.78,,
-2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,9.5,9.9,10.099,5.78,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,7.5,71.9,1.391,10.28,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,8.5,62.6,1.597,10.28,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,9.5,53.1,1.884,10.28,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,10.5,43.9,2.281,10.28,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,18.5,87.8,1.14,28.98,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,20.5,80.9,1.237,28.98,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,22.5,72.4,1.382,28.98,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,24.5,62.7,1.595,28.98,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,6.5,81.8,1.222,10.21,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,7.5,73.2,1.366,10.21,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,8.5,63.5,1.576,10.21,,
-2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,9.5,53.3,1.874,10.21,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,7.5,80.0,1.251,11.56,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,8.5,72.2,1.385,11.56,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,9.5,63.7,1.569,11.56,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,10.5,55.0,1.818,11.56,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,18.5,83.7,1.194,27.09,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,20.5,75.5,1.324,27.09,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,22.5,65.9,1.517,27.09,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,24.5,55.5,1.802,27.09,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,6.5,66.2,1.511,8.22,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,7.5,54.5,1.836,8.22,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,8.5,43.0,2.323,8.22,,
-2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,9.5,32.7,3.058,8.22,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,7.5,1.7,60.163,2.8,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,8.5,0.7,148.615,2.8,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,9.5,0.3,386.191,2.8,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,10.5,0.1,1049.114,2.8,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,18.5,44.3,2.256,18.19,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,20.5,32.3,3.093,18.19,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,22.5,22.4,4.471,18.19,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,24.5,14.7,6.807,18.19,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,6.5,32.6,3.064,5.52,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,7.5,21.7,4.605,5.52,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,8.5,13.7,7.312,5.52,,
-2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,9.5,8.2,12.206,5.52,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,7.5,77.5,1.29,11.13,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,8.5,69.2,1.445,11.13,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,9.5,60.4,1.657,11.13,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,10.5,51.4,1.947,11.13,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,18.5,82.7,1.209,26.67,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,20.5,74.2,1.348,26.67,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,22.5,64.3,1.555,26.67,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,24.5,53.8,1.86,26.67,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,6.5,61.5,1.627,7.77,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,7.5,49.3,2.028,7.77,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,8.5,37.9,2.641,7.77,,
-2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,9.5,27.9,3.582,7.77,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,7.5,69.1,1.447,9.91,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,8.5,59.4,1.682,9.91,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,9.5,49.7,2.012,9.91,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,10.5,40.4,2.473,9.91,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,18.5,70.1,1.427,22.95,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,20.5,58.9,1.698,22.95,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,22.5,47.5,2.106,22.95,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,24.5,36.6,2.73,22.95,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,6.5,35.9,2.783,5.76,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,7.5,24.5,4.076,5.76,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,8.5,15.9,6.299,5.76,,
-2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,9.5,9.8,10.226,5.76,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,7.5,70.1,1.426,10.04,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,8.5,60.6,1.65,10.04,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,9.5,50.9,1.964,10.04,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,10.5,41.7,2.401,10.04,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,18.5,87.0,1.149,28.59,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,20.5,79.9,1.252,28.59,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,22.5,71.2,1.405,28.59,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,24.5,61.3,1.631,28.59,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,6.5,77.3,1.294,9.52,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,7.5,67.5,1.482,9.52,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,8.5,57.0,1.756,9.52,,
-2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,9.5,46.5,2.153,9.52,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,7.5,82.0,1.22,11.96,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,8.5,74.7,1.339,11.96,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,9.5,66.6,1.501,11.96,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,10.5,58.1,1.72,11.96,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,18.5,94.0,1.064,33.82,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,20.5,89.8,1.114,33.82,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,22.5,84.0,1.191,33.82,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,24.5,76.6,1.305,33.82,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,6.5,97.7,1.023,16.3,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,7.5,95.9,1.043,16.3,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,8.5,93.2,1.072,16.3,,
-2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,9.5,89.6,1.116,16.3,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,7.5,19.8,5.057,5.29,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,8.5,12.5,7.995,5.29,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,9.5,7.6,13.204,5.29,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,10.5,4.4,22.675,5.29,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,18.5,83.3,1.2,26.91,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,20.5,75.0,1.334,26.91,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,22.5,65.3,1.532,26.91,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,24.5,54.8,1.826,26.91,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,6.5,72.9,1.372,8.95,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,7.5,62.2,1.609,8.95,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,8.5,51.1,1.957,8.95,,
-2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,9.5,40.5,2.47,8.95,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,7.5,7.5,13.239,3.98,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,8.5,4.0,25.222,3.98,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,9.5,2.0,50.388,3.98,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,10.5,0.9,104.986,3.98,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,18.5,43.5,2.296,18.07,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,20.5,31.6,3.163,18.07,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,22.5,21.8,4.596,18.07,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,24.5,14.2,7.034,18.07,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,6.5,52.1,1.919,6.97,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,7.5,39.6,2.524,6.97,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,8.5,28.7,3.48,6.97,,
-2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,9.5,19.9,5.018,6.97,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,7.5,41.5,2.412,7.14,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,8.5,31.0,3.229,7.14,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,9.5,22.3,4.488,7.14,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,10.5,15.5,6.457,7.14,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,18.5,34.2,2.925,16.63,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,20.5,23.3,4.294,16.63,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,22.5,15.0,6.67,16.63,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,24.5,9.1,10.937,16.63,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,6.5,6.0,16.528,3.21,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,7.5,2.8,36.429,3.21,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,8.5,1.2,85.726,3.21,,
-2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,9.5,0.5,213.717,3.21,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,7.5,11.7,8.517,4.5,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,8.5,6.7,14.94,4.5,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,9.5,3.6,27.441,4.5,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,10.5,1.9,52.507,4.5,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,18.5,72.5,1.38,23.53,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,20.5,61.7,1.622,23.53,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,22.5,50.4,1.985,23.53,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,24.5,39.5,2.535,23.53,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,6.5,76.1,1.315,9.35,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,7.5,66.0,1.516,9.35,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,8.5,55.3,1.81,9.35,,
-2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,9.5,44.7,2.237,9.35,,
-2026-11-28,210181,Serie A,Inter,Genoa,escanteios,7.5,60.4,1.655,8.9,,
-2026-11-28,210181,Serie A,Inter,Genoa,escanteios,8.5,49.9,2.004,8.9,,
-2026-11-28,210181,Serie A,Inter,Genoa,escanteios,9.5,39.9,2.505,8.9,,
-2026-11-28,210181,Serie A,Inter,Genoa,escanteios,10.5,31.0,3.225,8.9,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes,18.5,94.2,1.061,34.12,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes,20.5,90.1,1.109,34.12,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes,22.5,84.5,1.183,34.12,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes,24.5,77.3,1.293,34.12,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,6.5,85.4,1.171,10.87,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,7.5,77.8,1.285,10.87,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,8.5,69.0,1.449,10.87,,
-2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,9.5,59.5,1.681,10.87,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,7.5,75.4,1.326,10.79,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,8.5,66.7,1.499,10.79,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,9.5,57.5,1.738,10.79,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,10.5,48.4,2.065,10.79,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,18.5,91.3,1.095,31.28,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,20.5,85.8,1.165,31.28,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,22.5,78.7,1.271,31.28,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,24.5,70.1,1.426,31.28,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,6.5,96.9,1.032,15.38,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,7.5,94.5,1.058,15.38,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,8.5,91.2,1.097,15.38,,
-2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,9.5,86.7,1.153,15.38,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,7.5,64.6,1.549,9.36,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,8.5,54.4,1.839,9.36,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,9.5,44.4,2.251,9.36,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,10.5,35.3,2.835,9.36,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,18.5,72.5,1.379,23.54,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,20.5,61.7,1.62,23.54,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,22.5,50.4,1.983,23.54,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,24.5,39.5,2.531,23.54,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,6.5,87.3,1.146,11.28,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,7.5,80.3,1.244,11.28,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,8.5,72.1,1.387,11.28,,
-2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,9.5,63.0,1.587,11.28,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,7.5,70.4,1.421,10.07,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,8.5,60.9,1.643,10.07,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,9.5,51.2,1.953,10.07,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,10.5,41.9,2.385,10.07,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,18.5,52.1,1.92,19.45,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,20.5,39.8,2.514,19.45,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,22.5,28.9,3.46,19.45,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,24.5,20.0,5.007,19.45,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,6.5,39.7,2.521,6.03,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,7.5,27.8,3.594,6.03,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,8.5,18.5,5.397,6.03,,
-2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,9.5,11.8,8.507,6.03,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,7.5,94.4,1.059,16.25,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,8.5,91.3,1.095,16.25,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,9.5,87.3,1.145,16.25,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,10.5,82.5,1.212,16.25,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,18.5,86.8,1.152,28.49,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,20.5,79.6,1.256,28.49,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,22.5,70.8,1.412,28.49,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,24.5,60.9,1.641,28.49,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,6.5,29.4,3.406,5.29,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,7.5,19.0,5.261,5.29,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,8.5,11.6,8.598,5.29,,
-2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,9.5,6.8,14.783,5.29,,
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655380,Coupe de France,Le Poiré-sur-Vie,Sable Sur Sarthe,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,7.5,50.7,1.972,7.95,9.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,8.5,39.9,2.508,7.95,9.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,9.5,30.3,3.302,7.95,9.0,0.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,escanteios,10.5,22.3,4.49,7.95,9.0,0.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,18.5,39.2,2.549,17.4,24.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,20.5,27.7,3.612,17.4,24.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,22.5,18.5,5.405,17.4,24.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes,24.5,11.7,8.531,17.4,24.0,0.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,6.5,15.6,6.426,4.21,11.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,7.5,8.6,11.568,4.21,11.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,8.5,4.5,22.143,4.21,11.0,1.0
+2026-11-28,603822,Austrian Bundesliga,FK Austria Wien,Wolfsberger AC,chutes_gol,9.5,2.2,44.76,4.21,11.0,1.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655394,Coupe de France,US Reipertswiller,AS Sundhoffen,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655385,Coupe de France,Loon Plage FC,Racing Club de France,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655407,Coupe de France,US Feurs,Annecy FC,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655389,Coupe de France,US Cosne,CS Sedan,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655382,Coupe de France,VFC La Roche-sur-Yon,Chateaubriant,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,7.5,86.6,1.155,13.04,5.0,0.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,8.5,80.6,1.241,13.04,5.0,0.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,9.5,73.6,1.359,13.04,5.0,0.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,escanteios,10.5,66.0,1.516,13.04,5.0,0.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,18.5,87.0,1.149,28.59,33.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,20.5,79.9,1.252,28.59,33.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,22.5,71.2,1.405,28.59,33.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes,24.5,61.3,1.631,28.59,33.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,6.5,51.8,1.93,6.95,12.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,7.5,39.3,2.542,6.95,12.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,8.5,28.5,3.512,6.95,12.0,1.0
+2026-11-28,210536,Ligue 1,Angers,RC Lens,chutes_gol,9.5,19.7,5.074,6.95,12.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,7.5,40.4,2.475,7.05,5.0,0.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,8.5,30.0,3.335,7.05,5.0,0.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,9.5,21.4,4.667,7.05,5.0,0.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,escanteios,10.5,14.8,6.762,7.05,5.0,0.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,18.5,54.5,1.834,19.87,27.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,20.5,42.2,2.368,19.87,27.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,22.5,31.1,3.213,19.87,27.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes,24.5,21.9,4.577,19.87,27.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,6.5,24.4,4.105,4.92,8.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,7.5,15.0,6.646,4.92,8.0,1.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,8.5,8.8,11.404,4.92,8.0,0.0
+2026-11-28,654808,LigaPro Serie A,Universidad Católica del Ecuador,Independiente del Valle,chutes_gol,9.5,4.9,20.616,4.92,8.0,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655410,Coupe de France,AS Saint-Ouen L'Aumône,RC Calais,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655378,Coupe de France,Stade Sotteville CC,Quevilly - Rouen Métropole,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655376,Coupe de France,Nîmes Olympique,Grenoble Foot 38,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655412,Coupe de France,FC Chambly Oise,Avranches,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655401,Coupe de France,US Vermelles,ES Thaon,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655392,Coupe de France,Saint-Pierre Milizac,Stade Pontivyen,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,210184,Serie A,Torino,Lazio,escanteios,7.5,42.7,2.342,7.24,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,escanteios,8.5,32.1,3.113,7.24,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,escanteios,9.5,23.3,4.295,7.24,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,escanteios,10.5,16.3,6.131,7.24,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes,18.5,64.0,1.562,21.63,32.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes,20.5,52.2,1.917,21.63,32.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes,22.5,40.6,2.461,21.63,32.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes,24.5,30.2,3.308,21.63,32.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,6.5,36.2,2.764,5.78,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,7.5,24.8,4.041,5.78,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,8.5,16.0,6.233,5.78,11.0,1.0
+2026-11-28,210184,Serie A,Torino,Lazio,chutes_gol,9.5,9.9,10.099,5.78,11.0,1.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655416,Coupe de France,Bourg-en-Bresse,Thionville Lusitanos,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655383,Coupe de France,St Pryvé St Hilaire FC,Is-Selongey,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,7.5,71.9,1.391,10.28,14.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,8.5,62.6,1.597,10.28,14.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,9.5,53.1,1.884,10.28,14.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,escanteios,10.5,43.9,2.281,10.28,14.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,18.5,87.8,1.14,28.98,39.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,20.5,80.9,1.237,28.98,39.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,22.5,72.4,1.382,28.98,39.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes,24.5,62.7,1.595,28.98,39.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,6.5,81.8,1.222,10.21,12.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,7.5,73.2,1.366,10.21,12.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,8.5,63.5,1.576,10.21,12.0,1.0
+2026-11-28,213766,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,chutes_gol,9.5,53.3,1.874,10.21,12.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,7.5,80.0,1.251,11.56,6.0,0.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,8.5,72.2,1.385,11.56,6.0,0.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,9.5,63.7,1.569,11.56,6.0,0.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,escanteios,10.5,55.0,1.818,11.56,6.0,0.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,18.5,83.7,1.194,27.09,24.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,20.5,75.5,1.324,27.09,24.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,22.5,65.9,1.517,27.09,24.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes,24.5,55.5,1.802,27.09,24.0,0.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,6.5,66.2,1.511,8.22,9.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,7.5,54.5,1.836,8.22,9.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,8.5,43.0,2.323,8.22,9.0,1.0
+2026-11-28,213652,La Liga,Elche,Atlético Madrid,chutes_gol,9.5,32.7,3.058,8.22,9.0,0.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,7.5,1.7,60.163,2.8,11.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,8.5,0.7,148.615,2.8,11.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,9.5,0.3,386.191,2.8,11.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,escanteios,10.5,0.1,1049.114,2.8,11.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,18.5,44.3,2.256,18.19,35.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,20.5,32.3,3.093,18.19,35.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,22.5,22.4,4.471,18.19,35.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes,24.5,14.7,6.807,18.19,35.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,6.5,32.6,3.064,5.52,13.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,7.5,21.7,4.605,5.52,13.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,8.5,13.7,7.312,5.52,13.0,1.0
+2026-11-28,209650,Premier League,Ipswich Town,Aston Villa,chutes_gol,9.5,8.2,12.206,5.52,13.0,1.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655413,Coupe de France,US Castanet,Pau FC,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655409,Coupe de France,Mende Avenir Foot Lozere,Montpellier,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655372,Coupe de France,Puissalicon Magalas,Riviera FC,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655391,Coupe de France,Lannion,Stade Lavallois,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655402,Coupe de France,Saint-Étienne,FC Villefranche Beaujolais,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655379,Coupe de France,AS Furiani Agliani,Nancy,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655387,Coupe de France,Montluçon Football,Clermont Foot,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655377,Coupe de France,FC Bressuire,La Baule Le Pouliguen,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655390,Coupe de France,Tour d'Auvergne de Rennes,FC Rouen,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655381,Coupe de France,SC Massay,US Orléans,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,7.5,77.5,1.29,11.13,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,8.5,69.2,1.445,11.13,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,9.5,60.4,1.657,11.13,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,escanteios,10.5,51.4,1.947,11.13,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,18.5,82.7,1.209,26.67,22.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,20.5,74.2,1.348,26.67,22.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,22.5,64.3,1.555,26.67,22.0,0.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes,24.5,53.8,1.86,26.67,22.0,0.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,6.5,61.5,1.627,7.77,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,7.5,49.3,2.028,7.77,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,8.5,37.9,2.641,7.77,12.0,1.0
+2026-11-28,603823,Austrian Bundesliga,SC Austria Lustenau,SK Rapid Wien,chutes_gol,9.5,27.9,3.582,7.77,12.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,7.5,69.1,1.447,9.91,12.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,8.5,59.4,1.682,9.91,12.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,9.5,49.7,2.012,9.91,12.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,escanteios,10.5,40.4,2.473,9.91,12.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,18.5,70.1,1.427,22.95,26.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,20.5,58.9,1.698,22.95,26.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,22.5,47.5,2.106,22.95,26.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes,24.5,36.6,2.73,22.95,26.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,6.5,35.9,2.783,5.76,8.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,7.5,24.5,4.076,5.76,8.0,1.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,8.5,15.9,6.299,5.76,8.0,0.0
+2026-11-28,654807,LigaPro Serie A,Macará,LDU,chutes_gol,9.5,9.8,10.226,5.76,8.0,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,7.5,70.1,1.426,10.04,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,8.5,60.6,1.65,10.04,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,9.5,50.9,1.964,10.04,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,escanteios,10.5,41.7,2.401,10.04,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,18.5,87.0,1.149,28.59,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,20.5,79.9,1.252,28.59,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,22.5,71.2,1.405,28.59,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes,24.5,61.3,1.631,28.59,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,6.5,77.3,1.294,9.52,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,7.5,67.5,1.482,9.52,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,8.5,57.0,1.756,9.52,,0.0
+2026-11-28,655393,Coupe de France,Vannes,US Concarneau,chutes_gol,9.5,46.5,2.153,9.52,,0.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,7.5,82.0,1.22,11.96,10.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,8.5,74.7,1.339,11.96,10.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,9.5,66.6,1.501,11.96,10.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,escanteios,10.5,58.1,1.72,11.96,10.0,0.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,18.5,94.0,1.064,33.82,27.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,20.5,89.8,1.114,33.82,27.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,22.5,84.0,1.191,33.82,27.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes,24.5,76.6,1.305,33.82,27.0,1.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,6.5,97.7,1.023,16.3,4.0,0.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,7.5,95.9,1.043,16.3,4.0,0.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,8.5,93.2,1.072,16.3,4.0,0.0
+2026-11-28,602736,2. Bundesliga,VfL Osnabrück,Hannover 96,chutes_gol,9.5,89.6,1.116,16.3,4.0,0.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,7.5,19.8,5.057,5.29,14.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,8.5,12.5,7.995,5.29,14.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,9.5,7.6,13.204,5.29,14.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,escanteios,10.5,4.4,22.675,5.29,14.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,18.5,83.3,1.2,26.91,32.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,20.5,75.0,1.334,26.91,32.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,22.5,65.3,1.532,26.91,32.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes,24.5,54.8,1.826,26.91,32.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,6.5,72.9,1.372,8.95,13.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,7.5,62.2,1.609,8.95,13.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,8.5,51.1,1.957,8.95,13.0,1.0
+2026-11-28,210542,Ligue 1,Paris Saint-Germain,Lorient,chutes_gol,9.5,40.5,2.47,8.95,13.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,7.5,7.5,13.239,3.98,9.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,8.5,4.0,25.222,3.98,9.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,9.5,2.0,50.388,3.98,9.0,0.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,escanteios,10.5,0.9,104.986,3.98,9.0,0.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,18.5,43.5,2.296,18.07,25.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,20.5,31.6,3.163,18.07,25.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,22.5,21.8,4.596,18.07,25.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes,24.5,14.2,7.034,18.07,25.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,6.5,52.1,1.919,6.97,8.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,7.5,39.6,2.524,6.97,8.0,1.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,8.5,28.7,3.48,6.97,8.0,0.0
+2026-11-28,210539,Ligue 1,Le Mans,LOSC Lille,chutes_gol,9.5,19.9,5.018,6.97,8.0,0.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,7.5,41.5,2.412,7.14,14.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,8.5,31.0,3.229,7.14,14.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,9.5,22.3,4.488,7.14,14.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,escanteios,10.5,15.5,6.457,7.14,14.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,18.5,34.2,2.925,16.63,29.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,20.5,23.3,4.294,16.63,29.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,22.5,15.0,6.67,16.63,29.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes,24.5,9.1,10.937,16.63,29.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,6.5,6.0,16.528,3.21,9.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,7.5,2.8,36.429,3.21,9.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,8.5,1.2,85.726,3.21,9.0,1.0
+2026-11-28,210540,Ligue 1,OGC Nice,Troyes,chutes_gol,9.5,0.5,213.717,3.21,9.0,0.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,7.5,11.7,8.517,4.5,8.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,8.5,6.7,14.94,4.5,8.0,0.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,9.5,3.6,27.441,4.5,8.0,0.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,escanteios,10.5,1.9,52.507,4.5,8.0,0.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,18.5,72.5,1.38,23.53,36.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,20.5,61.7,1.622,23.53,36.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,22.5,50.4,1.985,23.53,36.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes,24.5,39.5,2.535,23.53,36.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,6.5,76.1,1.315,9.35,16.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,7.5,66.0,1.516,9.35,16.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,8.5,55.3,1.81,9.35,16.0,1.0
+2026-11-28,210538,Ligue 1,Le Havre,RC Strasbourg,chutes_gol,9.5,44.7,2.237,9.35,16.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,escanteios,7.5,60.4,1.655,8.9,11.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,escanteios,8.5,49.9,2.004,8.9,11.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,escanteios,9.5,39.9,2.505,8.9,11.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,escanteios,10.5,31.0,3.225,8.9,11.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes,18.5,94.2,1.061,34.12,26.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes,20.5,90.1,1.109,34.12,26.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes,22.5,84.5,1.183,34.12,26.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes,24.5,77.3,1.293,34.12,26.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,6.5,85.4,1.171,10.87,7.0,1.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,7.5,77.8,1.285,10.87,7.0,0.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,8.5,69.0,1.449,10.87,7.0,0.0
+2026-11-28,210181,Serie A,Inter,Genoa,chutes_gol,9.5,59.5,1.681,10.87,7.0,0.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,7.5,75.4,1.326,10.79,14.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,8.5,66.7,1.499,10.79,14.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,9.5,57.5,1.738,10.79,14.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,escanteios,10.5,48.4,2.065,10.79,14.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,18.5,91.3,1.095,31.28,32.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,20.5,85.8,1.165,31.28,32.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,22.5,78.7,1.271,31.28,32.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes,24.5,70.1,1.426,31.28,32.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,6.5,96.9,1.032,15.38,9.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,7.5,94.5,1.058,15.38,9.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,8.5,91.2,1.097,15.38,9.0,1.0
+2026-11-28,213657,La Liga,Real Madrid,Deportivo Alavés,chutes_gol,9.5,86.7,1.153,15.38,9.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,7.5,64.6,1.549,9.36,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,8.5,54.4,1.839,9.36,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,9.5,44.4,2.251,9.36,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,escanteios,10.5,35.3,2.835,9.36,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,18.5,72.5,1.379,23.54,23.0,1.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,20.5,61.7,1.62,23.54,23.0,1.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,22.5,50.4,1.983,23.54,23.0,1.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes,24.5,39.5,2.531,23.54,23.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,6.5,87.3,1.146,11.28,7.0,1.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,7.5,80.3,1.244,11.28,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,8.5,72.1,1.387,11.28,7.0,0.0
+2026-11-28,643013,Copa Libertadores,Palmeiras,Estudiantes de La Plata,chutes_gol,9.5,63.0,1.587,11.28,7.0,0.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,7.5,70.4,1.421,10.07,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,8.5,60.9,1.643,10.07,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,9.5,51.2,1.953,10.07,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,escanteios,10.5,41.9,2.385,10.07,10.0,0.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,18.5,52.1,1.92,19.45,20.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,20.5,39.8,2.514,19.45,20.0,0.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,22.5,28.9,3.46,19.45,20.0,0.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes,24.5,20.0,5.007,19.45,20.0,0.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,6.5,39.7,2.521,6.03,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,7.5,27.8,3.594,6.03,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,8.5,18.5,5.397,6.03,10.0,1.0
+2026-11-28,654806,LigaPro Serie A,Barcelona SC Guayaquil,Aucas,chutes_gol,9.5,11.8,8.507,6.03,10.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,7.5,94.4,1.059,16.25,10.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,8.5,91.3,1.095,16.25,10.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,9.5,87.3,1.145,16.25,10.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,escanteios,10.5,82.5,1.212,16.25,10.0,0.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,18.5,86.8,1.152,28.49,26.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,20.5,79.6,1.256,28.49,26.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,22.5,70.8,1.412,28.49,26.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes,24.5,60.9,1.641,28.49,26.0,1.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,6.5,29.4,3.406,5.29,6.0,0.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,7.5,19.0,5.261,5.29,6.0,0.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,8.5,11.6,8.598,5.29,6.0,0.0
+2026-11-28,655435,Brasileirão Serie B,Fortaleza,Criciúma,chutes_gol,9.5,6.8,14.783,5.29,6.0,0.0
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,escanteios,7.5,79.7,1.255,11.5,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,escanteios,8.5,71.9,1.392,11.5,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,escanteios,9.5,63.3,1.579,11.5,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,escanteios,10.5,54.5,1.834,11.5,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes,18.5,96.7,1.034,38.24,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes,20.5,94.1,1.063,38.24,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes,22.5,90.2,1.109,38.24,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes,24.5,84.8,1.18,38.24,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes_gol,6.5,78.2,1.279,9.64,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes_gol,7.5,68.6,1.458,9.64,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes_gol,8.5,58.2,1.719,9.64,,
+2026-11-29,7355,Brasileirão Serie A,Botafogo,Bahia,chutes_gol,9.5,47.7,2.096,9.64,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,escanteios,7.5,65.7,1.522,9.48,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,escanteios,8.5,55.6,1.799,9.48,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,escanteios,9.5,45.7,2.19,9.48,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,escanteios,10.5,36.5,2.742,9.48,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes,18.5,90.9,1.1,30.94,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes,20.5,85.2,1.173,30.94,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes,22.5,77.9,1.283,30.94,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes,24.5,69.2,1.445,30.94,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes_gol,6.5,87.5,1.143,11.33,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes_gol,7.5,80.7,1.24,11.33,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes_gol,8.5,72.5,1.38,11.33,,
+2026-11-29,210185,Serie A,Udinese,Fiorentina,chutes_gol,9.5,63.4,1.577,11.33,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,escanteios,7.5,75.3,1.328,10.76,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,escanteios,8.5,66.5,1.503,10.76,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,escanteios,9.5,57.4,1.744,10.76,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,escanteios,10.5,48.2,2.074,10.76,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes,18.5,98.3,1.017,43.65,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes,20.5,96.8,1.033,43.65,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes,22.5,94.3,1.06,43.65,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes,24.5,90.6,1.104,43.65,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes_gol,6.5,89.6,1.116,11.88,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes_gol,7.5,83.6,1.196,11.88,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes_gol,8.5,76.2,1.312,11.88,,
+2026-11-29,209648,Premier League,Everton,Liverpool FC,chutes_gol,9.5,67.8,1.474,11.88,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,escanteios,7.5,88.1,1.135,13.47,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,escanteios,8.5,82.6,1.21,13.47,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,escanteios,9.5,76.1,1.314,13.47,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,escanteios,10.5,68.9,1.452,13.47,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes,18.5,53.5,1.869,19.69,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes,20.5,41.2,2.427,19.69,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes,22.5,30.2,3.315,19.69,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes,24.5,21.0,4.756,19.69,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes_gol,6.5,39.7,2.518,6.03,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes_gol,7.5,27.9,3.588,6.03,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes_gol,8.5,18.6,5.387,6.03,,
+2026-11-29,602739,2. Bundesliga,SpVgg Greuther Fürth,Arminia Bielefeld,chutes_gol,9.5,11.8,8.486,6.03,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,escanteios,7.5,72.9,1.371,10.41,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,escanteios,8.5,63.8,1.568,10.41,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,escanteios,9.5,54.3,1.841,10.41,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,escanteios,10.5,45.1,2.218,10.41,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes,18.5,91.0,1.099,30.99,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes,20.5,85.3,1.172,30.99,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes,22.5,78.1,1.281,30.99,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes,24.5,69.3,1.442,30.99,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes_gol,6.5,87.7,1.141,11.37,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes_gol,7.5,80.9,1.236,11.37,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes_gol,8.5,72.8,1.373,11.37,,
+2026-11-29,602738,2. Bundesliga,Eintracht Braunschweig,VfL Wolfsburg,chutes_gol,9.5,63.8,1.567,11.37,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655411,Coupe de France,FC St Paul en Jarez,Chassieu Décines FC,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,escanteios,7.5,85.3,1.172,12.7,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,escanteios,8.5,79.0,1.266,12.7,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,escanteios,9.5,71.7,1.396,12.7,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,escanteios,10.5,63.7,1.569,12.7,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes,18.5,84.5,1.184,27.37,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes,20.5,76.5,1.308,27.37,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes,22.5,67.0,1.492,27.37,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes,24.5,56.7,1.764,27.37,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes_gol,6.5,93.6,1.068,13.29,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes_gol,7.5,89.4,1.119,13.29,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes_gol,8.5,83.9,1.192,13.29,,
+2026-11-29,602737,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,chutes_gol,9.5,77.2,1.296,13.29,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655406,Coupe de France,Rochefort FC,Stade Bordelais,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655414,Coupe de France,RC Chambéry,Genêts Anglet,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655396,Coupe de France,AS Talange,US Oberlauterbach Eberbach,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655408,Coupe de France,Les Ulis,ESA Linas-Montlhéry,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,escanteios,7.5,4.4,22.947,3.47,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,escanteios,8.5,2.1,48.251,3.47,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,escanteios,9.5,0.9,106.557,3.47,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,escanteios,10.5,0.4,245.724,3.47,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes,18.5,22.7,4.406,14.81,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes,20.5,14.0,7.139,14.81,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes,22.5,8.1,12.286,14.81,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes,24.5,4.5,22.381,14.81,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes_gol,6.5,17.4,5.758,4.36,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes_gol,7.5,9.9,10.109,4.36,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes_gol,8.5,5.3,18.855,4.36,,
+2026-11-29,215659,La Liga,Valencia,Osasuna,chutes_gol,9.5,2.7,37.123,4.36,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655397,Coupe de France,SR Saint-Die Kellermann,Sochaux,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,escanteios,7.5,31.0,3.225,6.26,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,escanteios,8.5,21.6,4.628,6.26,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,escanteios,9.5,14.5,6.916,6.26,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,escanteios,10.5,9.3,10.724,6.26,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes,18.5,53.5,1.869,19.69,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes,20.5,41.2,2.427,19.69,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes,22.5,30.2,3.315,19.69,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes,24.5,21.0,4.756,19.69,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes_gol,6.5,85.5,1.169,10.9,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes_gol,7.5,78.0,1.282,10.9,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes_gol,8.5,69.2,1.444,10.9,,
+2026-11-29,603825,Austrian Bundesliga,SV Ried,TSV Hartberg,chutes_gol,9.5,59.7,1.674,10.9,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,escanteios,7.5,81.6,1.226,11.86,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,escanteios,8.5,74.2,1.348,11.86,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,escanteios,9.5,66.0,1.515,11.86,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,escanteios,10.5,57.4,1.741,11.86,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes,24.5,61.4,1.628,28.61,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes_gol,6.5,70.8,1.412,8.71,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes_gol,7.5,59.8,1.673,8.71,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes_gol,8.5,48.5,2.06,8.71,,
+2026-11-29,603824,Austrian Bundesliga,SK Sturm Graz,WSG Tirol,chutes_gol,9.5,38.0,2.633,8.71,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655373,Coupe de France,US Marseille Endoume Catalans,Etoile FC Fréjus Saint-Raphaël,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,escanteios,7.5,53.1,1.884,8.17,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,escanteios,8.5,42.2,2.367,8.17,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,escanteios,9.5,32.5,3.078,8.17,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,escanteios,10.5,24.2,4.131,8.17,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes,18.5,81.7,1.224,26.28,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes,20.5,72.9,1.372,26.28,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes,22.5,62.8,1.592,26.28,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes,24.5,52.2,1.917,26.28,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes_gol,6.5,83.3,1.2,10.46,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes_gol,7.5,75.1,1.332,10.46,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes_gol,8.5,65.7,1.522,10.46,,
+2026-11-29,210183,Serie A,Sassuolo,SSC Napoli,chutes_gol,9.5,55.8,1.792,10.46,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,escanteios,7.5,33.9,2.949,6.5,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,escanteios,8.5,24.1,4.146,6.5,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,escanteios,9.5,16.5,6.064,6.5,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,escanteios,10.5,10.9,9.198,6.5,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes,18.5,65.2,1.534,21.87,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes,20.5,53.5,1.871,21.87,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes,22.5,41.9,2.386,21.87,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes,24.5,31.4,3.186,21.87,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes_gol,6.5,35.6,2.812,5.73,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes_gol,7.5,24.2,4.129,5.73,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes_gol,8.5,15.6,6.4,5.73,,
+2026-11-29,210537,Ligue 1,AJ Auxerre,Olympique de Marseille,chutes_gol,9.5,9.6,10.422,5.73,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655403,Coupe de France,Limonest FC,Hauts Lyonnais,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,escanteios,7.5,93.3,1.071,15.57,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,escanteios,8.5,89.8,1.114,15.57,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,escanteios,9.5,85.2,1.173,15.57,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,escanteios,10.5,79.8,1.253,15.57,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes,18.5,95.4,1.049,35.64,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes,20.5,91.9,1.088,35.64,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes,22.5,87.0,1.15,35.64,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes,24.5,80.5,1.242,35.64,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes_gol,6.5,91.6,1.092,12.5,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes_gol,7.5,86.5,1.157,12.5,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes_gol,8.5,79.9,1.251,12.5,,
+2026-11-29,209646,Premier League,Brighton & Hove Albion,Newcastle United,chutes_gol,9.5,72.3,1.384,12.5,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,escanteios,7.5,84.1,1.189,12.4,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,escanteios,8.5,77.3,1.293,12.4,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,escanteios,9.5,69.7,1.434,12.4,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,escanteios,10.5,61.6,1.624,12.4,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes,18.5,65.0,1.539,21.82,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes,20.5,53.2,1.88,21.82,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes,22.5,41.6,2.402,21.82,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes,24.5,31.1,3.212,21.82,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes_gol,6.5,34.5,2.899,5.66,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes_gol,7.5,23.3,4.292,5.66,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes_gol,8.5,14.9,6.71,5.66,,
+2026-11-29,209654,Premier League,Sunderland,Tottenham Hotspur,chutes_gol,9.5,9.1,11.024,5.66,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,escanteios,7.5,53.3,1.878,8.18,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,escanteios,8.5,42.4,2.357,8.18,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,escanteios,9.5,32.7,3.061,8.18,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,escanteios,10.5,24.4,4.105,8.18,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes,18.5,80.4,1.244,25.82,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes,20.5,71.2,1.404,25.82,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes,22.5,60.9,1.642,25.82,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes,24.5,50.1,1.995,25.82,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes_gol,6.5,36.5,2.74,5.8,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes_gol,7.5,25.0,3.997,5.8,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes_gol,8.5,16.3,6.15,5.8,,
+2026-11-29,209647,Premier League,Crystal Palace,Hull City,chutes_gol,9.5,10.1,9.939,5.8,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,escanteios,7.5,79.3,1.261,11.43,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,escanteios,8.5,71.4,1.401,11.43,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,escanteios,9.5,62.8,1.592,11.43,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,escanteios,10.5,54.0,1.853,11.43,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes,18.5,82.5,1.212,26.59,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes,20.5,74.0,1.352,26.59,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes,22.5,64.1,1.561,26.59,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes,24.5,53.5,1.87,26.59,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes_gol,6.5,90.9,1.1,12.26,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes_gol,7.5,85.4,1.171,12.26,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes_gol,8.5,78.5,1.273,12.26,,
+2026-11-29,209649,Premier League,Fulham,Bournemouth,chutes_gol,9.5,70.6,1.417,12.26,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,escanteios,7.5,81.2,1.231,11.8,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,escanteios,8.5,73.8,1.355,11.8,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,escanteios,9.5,65.5,1.526,11.8,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,escanteios,10.5,56.9,1.757,11.8,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes,18.5,98.4,1.016,43.87,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes,20.5,96.9,1.032,43.87,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes,22.5,94.4,1.059,43.87,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes,24.5,90.8,1.101,43.87,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes_gol,6.5,98.0,1.02,16.67,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes_gol,7.5,96.4,1.038,16.67,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes_gol,8.5,94.0,1.064,16.67,,
+2026-11-29,213762,Bundesliga,SC Freiburg,RB Leipzig,chutes_gol,9.5,90.6,1.103,16.67,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655371,Coupe de France,La Tamponnaise,Angoulême Charente FC,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,656541,Coupe de France,Nantes,FC Nueillaubiers,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,escanteios,7.5,70.2,1.424,10.04,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,escanteios,8.5,60.7,1.648,10.04,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,escanteios,9.5,51.0,1.961,10.04,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,escanteios,10.5,41.7,2.397,10.04,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes,18.5,87.1,1.148,28.61,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes,20.5,80.0,1.25,28.61,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes,22.5,71.3,1.403,28.61,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes,24.5,61.5,1.627,28.61,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes_gol,6.5,77.4,1.292,9.53,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes_gol,7.5,67.6,1.479,9.53,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes_gol,8.5,57.1,1.752,9.53,,
+2026-11-29,655370,Coupe de France,FC Nueillaubiers,Nantes,chutes_gol,9.5,46.6,2.147,9.53,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,escanteios,7.5,58.9,1.699,8.73,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,escanteios,8.5,48.2,2.074,8.73,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,escanteios,9.5,38.2,2.615,8.73,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,escanteios,10.5,29.4,3.398,8.73,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes,18.5,95.6,1.046,35.95,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes,20.5,92.2,1.085,35.95,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes,22.5,87.4,1.144,35.95,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes,24.5,81.1,1.234,35.95,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes_gol,6.5,98.3,1.017,17.13,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes_gol,7.5,96.9,1.032,17.13,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes_gol,8.5,94.7,1.056,17.13,,
+2026-11-29,213651,La Liga,Deportivo de A Coruña,FC Barcelona,chutes_gol,9.5,91.7,1.09,17.13,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,escanteios,7.5,98.9,1.011,22.29,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,escanteios,8.5,98.1,1.02,22.29,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,escanteios,9.5,96.9,1.032,22.29,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,escanteios,10.5,95.3,1.05,22.29,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes,18.5,99.4,1.006,52.87,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes,20.5,98.7,1.013,52.87,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes,22.5,97.5,1.026,52.87,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes,24.5,95.4,1.048,52.87,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes_gol,6.5,97.9,1.022,16.5,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes_gol,7.5,96.2,1.04,16.5,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes_gol,8.5,93.6,1.068,16.5,,
+2026-11-29,603826,Austrian Bundesliga,Red Bull Salzburg,LASK,chutes_gol,9.5,90.2,1.109,16.5,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,escanteios,7.5,86.9,1.151,13.1,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,escanteios,8.5,80.9,1.236,13.1,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,escanteios,9.5,74.0,1.351,13.1,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,escanteios,10.5,66.5,1.505,13.1,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes,18.5,94.2,1.061,34.08,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes,20.5,90.2,1.109,34.08,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes,22.5,84.5,1.183,34.08,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes,24.5,77.3,1.293,34.08,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes_gol,6.5,92.0,1.086,12.66,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes_gol,7.5,87.1,1.148,12.66,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes_gol,8.5,80.8,1.238,12.66,,
+2026-11-29,210544,Ligue 1,Toulouse,Stade Rennais,chutes_gol,9.5,73.3,1.364,12.66,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,escanteios,7.5,95.2,1.051,16.74,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,escanteios,8.5,92.4,1.082,16.74,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,escanteios,9.5,88.8,1.127,16.74,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,escanteios,10.5,84.3,1.186,16.74,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes,18.5,97.0,1.031,38.91,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes,20.5,94.5,1.058,38.91,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes,22.5,90.8,1.101,38.91,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes,24.5,85.7,1.167,38.91,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes_gol,6.5,98.2,1.018,16.95,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes_gol,7.5,96.7,1.034,16.95,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes_gol,8.5,94.4,1.059,16.95,,
+2026-11-29,209645,Premier League,Arsenal,Manchester City,chutes_gol,9.5,91.3,1.095,16.95,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,escanteios,7.5,88.8,1.126,13.7,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,escanteios,8.5,83.6,1.197,13.7,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,escanteios,9.5,77.3,1.294,13.7,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,escanteios,10.5,70.2,1.424,13.7,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes,18.5,96.9,1.032,38.63,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes,20.5,94.4,1.06,38.63,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes,22.5,90.6,1.104,38.63,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes,24.5,85.3,1.172,38.63,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes_gol,6.5,97.8,1.023,16.37,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes_gol,7.5,96.0,1.042,16.37,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes_gol,8.5,93.4,1.071,16.37,,
+2026-11-29,213765,Bundesliga,TSG Hoffenheim,FC Augsburg,chutes_gol,9.5,89.8,1.113,16.37,,
+2026-11-29,210177,Serie A,AS Roma,Monza,escanteios,7.5,85.1,1.175,12.65,,
+2026-11-29,210177,Serie A,AS Roma,Monza,escanteios,8.5,78.7,1.271,12.65,,
+2026-11-29,210177,Serie A,AS Roma,Monza,escanteios,9.5,71.3,1.402,12.65,,
+2026-11-29,210177,Serie A,AS Roma,Monza,escanteios,10.5,63.4,1.578,12.65,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes,18.5,97.0,1.031,38.96,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes,20.5,94.6,1.057,38.96,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes,22.5,90.9,1.1,38.96,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes,24.5,85.7,1.166,38.96,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes_gol,6.5,98.6,1.014,17.79,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes_gol,7.5,97.5,1.026,17.79,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes_gol,8.5,95.7,1.045,17.79,,
+2026-11-29,210177,Serie A,AS Roma,Monza,chutes_gol,9.5,93.1,1.074,17.79,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,escanteios,7.5,59.1,1.692,8.76,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,escanteios,8.5,48.5,2.062,8.76,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,escanteios,9.5,38.5,2.597,8.76,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,escanteios,10.5,29.7,3.37,8.76,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes,18.5,74.9,1.336,24.14,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes,20.5,64.5,1.551,24.14,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes,22.5,53.4,1.873,24.14,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes,24.5,42.4,2.357,24.14,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes_gol,6.5,85.8,1.166,10.95,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes_gol,7.5,78.4,1.276,10.95,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes_gol,8.5,69.7,1.435,10.95,,
+2026-11-29,213650,La Liga,Celta Vigo,Villarreal,chutes_gol,9.5,60.2,1.661,10.95,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,escanteios,7.5,96.5,1.037,17.86,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,escanteios,8.5,94.3,1.061,17.86,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,escanteios,9.5,91.4,1.094,17.86,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,escanteios,10.5,87.7,1.14,17.86,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes,18.5,99.1,1.009,49.17,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes,20.5,98.2,1.019,49.17,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes,22.5,96.5,1.036,49.17,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes,24.5,94.0,1.064,49.17,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes_gol,6.5,98.9,1.011,18.41,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes_gol,7.5,97.9,1.021,18.41,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes_gol,8.5,96.4,1.038,18.41,,
+2026-11-29,213760,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,chutes_gol,9.5,94.2,1.062,18.41,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,escanteios,7.5,86.7,1.154,13.05,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,escanteios,8.5,80.7,1.239,13.05,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,escanteios,9.5,73.7,1.356,13.05,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,escanteios,10.5,66.1,1.513,13.05,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes,18.5,91.1,1.098,31.09,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes,20.5,85.5,1.169,31.09,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes,22.5,78.3,1.277,31.09,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes,24.5,69.6,1.436,31.09,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes_gol,6.5,87.1,1.148,11.24,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes_gol,7.5,80.1,1.248,11.24,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes_gol,8.5,71.8,1.392,11.24,,
+2026-11-29,7358,Brasileirão Serie A,Coritiba,Flamengo,chutes_gol,9.5,62.7,1.596,11.24,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,escanteios,7.5,59.8,1.671,8.83,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,escanteios,8.5,49.2,2.031,8.83,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,escanteios,9.5,39.3,2.547,8.83,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,escanteios,10.5,30.4,3.293,8.83,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes,18.5,82.0,1.22,26.39,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes,20.5,73.3,1.365,26.39,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes,22.5,63.3,1.581,26.39,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes,24.5,52.6,1.901,26.39,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes_gol,6.5,75.6,1.322,9.29,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes_gol,7.5,65.5,1.527,9.29,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes_gol,8.5,54.7,1.828,9.29,,
+2026-11-29,7363,Brasileirão Serie A,Vitória,Santos,chutes_gol,9.5,44.1,2.265,9.29,,
+2026-11-29,210179,Serie A,Como,Juventus,escanteios,7.5,93.2,1.072,15.52,,
+2026-11-29,210179,Serie A,Como,Juventus,escanteios,8.5,89.6,1.116,15.52,,
+2026-11-29,210179,Serie A,Como,Juventus,escanteios,9.5,85.0,1.176,15.52,,
+2026-11-29,210179,Serie A,Como,Juventus,escanteios,10.5,79.6,1.256,15.52,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes,18.5,97.6,1.024,40.73,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes,20.5,95.6,1.046,40.73,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes,22.5,92.4,1.082,40.73,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes,24.5,87.9,1.138,40.73,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes_gol,6.5,93.7,1.067,13.33,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes_gol,7.5,89.5,1.117,13.33,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes_gol,8.5,84.1,1.189,13.33,,
+2026-11-29,210179,Serie A,Como,Juventus,chutes_gol,9.5,77.4,1.291,13.33,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,escanteios,7.5,58.6,1.705,8.71,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,escanteios,8.5,48.0,2.084,8.71,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,escanteios,9.5,38.0,2.631,8.71,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,escanteios,10.5,29.2,3.423,8.71,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes,18.5,82.5,1.212,26.57,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes,20.5,73.9,1.353,26.57,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes,22.5,64.0,1.563,26.57,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes,24.5,53.4,1.873,26.57,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes_gol,6.5,89.1,1.123,11.73,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes_gol,7.5,82.8,1.207,11.73,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes_gol,8.5,75.3,1.329,11.73,,
+2026-11-29,210541,Ligue 1,Olympique Lyonnais,AS Monaco,chutes_gol,9.5,66.7,1.5,11.73,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,escanteios,7.5,60.3,1.659,8.88,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,escanteios,8.5,49.7,2.011,8.88,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,escanteios,9.5,39.7,2.517,8.88,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,escanteios,10.5,30.8,3.246,8.88,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes,18.5,66.4,1.505,22.13,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes,20.5,54.8,1.824,22.13,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes,22.5,43.3,2.311,22.13,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes,24.5,32.6,3.063,22.13,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes_gol,6.5,76.4,1.308,9.4,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes_gol,7.5,66.4,1.505,9.4,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes_gol,8.5,55.8,1.793,9.4,,
+2026-11-29,215658,La Liga,Real Sociedad,Sevilla,chutes_gol,9.5,45.2,2.211,9.4,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,escanteios,7.5,62.8,1.592,9.15,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,escanteios,8.5,52.4,1.907,9.15,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,escanteios,9.5,42.4,2.356,9.15,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,escanteios,10.5,33.4,2.996,9.15,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes,18.5,84.1,1.189,27.22,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes,20.5,76.0,1.316,27.22,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes,22.5,66.5,1.505,27.22,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes,24.5,56.1,1.784,27.22,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes_gol,6.5,56.8,1.762,7.35,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes_gol,7.5,44.3,2.255,7.35,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes_gol,8.5,33.1,3.021,7.35,,
+2026-11-29,7357,Brasileirão Serie A,Corinthians,Grêmio,chutes_gol,9.5,23.7,4.224,7.35,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,escanteios,7.5,55.9,1.789,8.44,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,escanteios,8.5,45.1,2.215,8.44,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,escanteios,9.5,35.3,2.836,8.44,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,escanteios,10.5,26.7,3.747,8.44,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes,18.5,68.4,1.461,22.57,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes,20.5,57.0,1.753,22.57,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes,22.5,45.6,2.195,22.57,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes,24.5,34.8,2.875,22.57,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes_gol,6.5,62.9,1.589,7.9,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes_gol,7.5,50.9,1.965,7.9,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes_gol,8.5,39.4,2.536,7.9,,
+2026-11-29,7361,Brasileirão Serie A,Mirassol,Athletico,chutes_gol,9.5,29.3,3.408,7.9,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,escanteios,7.5,94.5,1.058,16.26,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,escanteios,8.5,91.4,1.094,16.26,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,escanteios,9.5,87.4,1.144,16.26,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,escanteios,10.5,82.6,1.211,16.26,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes,18.5,95.3,1.049,35.59,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes,20.5,91.8,1.089,35.59,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes,22.5,86.9,1.151,35.59,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes,24.5,80.4,1.244,35.59,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes_gol,6.5,82.6,1.211,10.33,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes_gol,7.5,74.1,1.349,10.33,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes_gol,8.5,64.6,1.549,10.33,,
+2026-11-29,7360,Brasileirão Serie A,Internacional,Red Bull Bragantino,chutes_gol,9.5,54.5,1.834,10.33,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,escanteios,7.5,85.5,1.169,12.76,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,escanteios,8.5,79.2,1.262,12.76,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,escanteios,9.5,72.0,1.389,12.76,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,escanteios,10.5,64.1,1.56,12.76,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes,18.5,92.8,1.078,32.54,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes,20.5,88.0,1.136,32.54,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes,22.5,81.6,1.226,32.54,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes,24.5,73.7,1.358,32.54,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,6.5,82.3,1.215,10.29,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,7.5,73.8,1.355,10.29,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,8.5,64.2,1.557,10.29,,
+2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,9.5,54.2,1.846,10.29,,
