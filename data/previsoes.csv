@@ -12815,51 +12815,75 @@ data_jogo,fixture_id,liga,time_casa,time_fora,mercado,linha,prob_over,odd_justa,
 2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,7.5,73.8,1.355,10.29,9.0,1.0
 2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,8.5,64.2,1.557,10.29,9.0,1.0
 2026-11-29,7354,Brasileirão Serie A,Atlético Mineiro,Vasco da Gama,chutes_gol,9.5,54.2,1.846,10.29,9.0,0.0
-2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,7.5,64.3,1.556,9.31,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,8.5,54.0,1.852,9.31,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,9.5,44.0,2.273,9.31,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,10.5,34.8,2.87,9.31,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,18.5,76.2,1.312,24.5,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,20.5,66.1,1.514,24.5,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,22.5,55.1,1.814,24.5,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,24.5,44.1,2.266,24.5,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,6.5,54.5,1.835,7.16,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,7.5,42.0,2.381,7.16,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,8.5,30.9,3.237,7.16,,
-2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,9.5,21.7,4.599,7.16,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,7.5,15.4,6.478,4.89,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,8.5,9.3,10.787,4.89,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,9.5,5.3,18.793,4.89,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,10.5,2.9,34.093,4.89,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,18.5,50.2,1.992,19.13,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,20.5,37.9,2.639,19.13,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,22.5,27.2,3.679,19.13,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,24.5,18.5,5.394,19.13,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,6.5,49.5,2.02,6.76,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,7.5,37.0,2.701,6.76,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,8.5,26.4,3.793,6.76,,
-2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,9.5,17.9,5.573,6.76,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,7.5,9.3,10.775,4.21,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,8.5,5.1,19.796,4.21,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,9.5,2.6,38.126,4.21,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,10.5,1.3,76.577,4.21,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,18.5,52.9,1.891,19.58,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,20.5,40.6,2.466,19.58,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,22.5,29.6,3.382,19.58,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,24.5,20.5,4.875,19.58,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,6.5,8.5,11.734,3.52,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,7.5,4.2,24.125,3.52,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,8.5,1.9,52.91,3.52,,
-2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,9.5,0.8,122.861,3.52,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,7.5,70.2,1.425,10.03,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,8.5,60.6,1.65,10.03,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,9.5,50.9,1.965,10.03,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,10.5,41.6,2.404,10.03,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,18.5,87.1,1.148,28.59,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,20.5,80.0,1.25,28.59,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,22.5,71.3,1.403,28.59,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,24.5,61.4,1.628,28.59,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,6.5,77.4,1.292,9.52,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,7.5,67.6,1.479,9.52,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,8.5,57.0,1.753,9.52,,
-2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,9.5,46.5,2.15,9.52,,
+2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,7.5,64.3,1.556,9.31,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,8.5,54.0,1.852,9.31,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,9.5,44.0,2.273,9.31,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,escanteios,10.5,34.8,2.87,9.31,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,18.5,76.2,1.312,24.5,28.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,20.5,66.1,1.514,24.5,28.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,22.5,55.1,1.814,24.5,28.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes,24.5,44.1,2.266,24.5,28.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,6.5,54.5,1.835,7.16,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,7.5,42.0,2.381,7.16,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,8.5,30.9,3.237,7.16,12.0,1.0
+2026-11-30,210182,Serie A,Lecce,Atalanta,chutes_gol,9.5,21.7,4.599,7.16,12.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,7.5,15.4,6.478,4.89,9.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,8.5,9.3,10.787,4.89,9.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,9.5,5.3,18.793,4.89,9.0,0.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,escanteios,10.5,2.9,34.093,4.89,9.0,0.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,18.5,50.2,1.992,19.13,27.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,20.5,37.9,2.639,19.13,27.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,22.5,27.2,3.679,19.13,27.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes,24.5,18.5,5.394,19.13,27.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,6.5,49.5,2.02,6.76,7.0,1.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,7.5,37.0,2.701,6.76,7.0,0.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,8.5,26.4,3.793,6.76,7.0,0.0
+2026-11-30,210178,Serie A,Cagliari,AC Milan,chutes_gol,9.5,17.9,5.573,6.76,7.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,7.5,9.3,10.775,4.21,7.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,8.5,5.1,19.796,4.21,7.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,9.5,2.6,38.126,4.21,7.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,escanteios,10.5,1.3,76.577,4.21,7.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,18.5,52.9,1.891,19.58,23.0,1.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,20.5,40.6,2.466,19.58,23.0,1.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,22.5,29.6,3.382,19.58,23.0,1.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes,24.5,20.5,4.875,19.58,23.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,6.5,8.5,11.734,3.52,6.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,7.5,4.2,24.125,3.52,6.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,8.5,1.9,52.91,3.52,6.0,0.0
+2026-11-30,213653,La Liga,Espanyol,Getafe,chutes_gol,9.5,0.8,122.861,3.52,6.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,7.5,70.2,1.425,10.03,7.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,8.5,60.6,1.65,10.03,7.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,9.5,50.9,1.965,10.03,7.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,escanteios,10.5,41.6,2.404,10.03,7.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,18.5,87.1,1.148,28.59,19.0,1.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,20.5,80.0,1.25,28.59,19.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,22.5,71.3,1.403,28.59,19.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes,24.5,61.4,1.628,28.59,19.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,6.5,77.4,1.292,9.52,5.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,7.5,67.6,1.479,9.52,5.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,8.5,57.0,1.753,9.52,5.0,0.0
+2026-11-30,654811,LigaPro Serie A,Mushuc Runa SC,Técnico Universitario,chutes_gol,9.5,46.5,2.15,9.52,5.0,0.0
+2026-12-01,604420,Coppa Italia,Inter,Genoa,escanteios,7.5,68.4,1.462,9.8,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,escanteios,8.5,58.6,1.707,9.8,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,escanteios,9.5,48.8,2.051,9.8,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,escanteios,10.5,39.5,2.533,9.8,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes,18.5,93.4,1.07,33.1,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes,20.5,88.9,1.125,33.1,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes,22.5,82.8,1.208,33.1,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes,24.5,75.1,1.331,33.1,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes_gol,6.5,81.9,1.222,10.2,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes_gol,7.5,73.2,1.366,10.2,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes_gol,8.5,63.4,1.576,10.2,,
+2026-12-01,604420,Coppa Italia,Inter,Genoa,chutes_gol,9.5,53.3,1.876,10.2,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,escanteios,7.5,34.2,2.928,6.52,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,escanteios,8.5,24.3,4.111,6.52,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,escanteios,9.5,16.6,6.008,6.52,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,escanteios,10.5,11.0,9.106,6.52,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes,18.5,48.9,2.044,18.92,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes,20.5,36.7,2.728,18.92,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes,22.5,26.1,3.833,18.92,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes,24.5,17.6,5.669,18.92,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,6.5,64.5,1.55,8.05,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,7.5,52.6,1.902,8.05,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,8.5,41.1,2.433,8.05,,
+2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,9.5,30.9,3.241,8.05,,
