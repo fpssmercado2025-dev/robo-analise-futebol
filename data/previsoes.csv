@@ -12887,135 +12887,279 @@ data_jogo,fixture_id,liga,time_casa,time_fora,mercado,linha,prob_over,odd_justa,
 2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,7.5,52.6,1.902,8.05,10.0,1.0
 2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,8.5,41.1,2.433,8.05,10.0,1.0
 2026-12-01,209659,Premier League,Coventry City,Ipswich Town,chutes_gol,9.5,30.9,3.241,8.05,10.0,1.0
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,7.5,93.5,1.07,15.59,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,8.5,89.9,1.112,15.59,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,9.5,85.4,1.171,15.59,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,10.5,80.0,1.249,15.59,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,18.5,95.9,1.043,36.42,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,20.5,92.7,1.079,36.42,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,22.5,88.1,1.135,36.42,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,24.5,82.0,1.219,36.42,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,6.5,94.7,1.056,13.82,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,7.5,91.1,1.098,13.82,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,8.5,86.2,1.16,13.82,,
-2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,9.5,80.2,1.247,13.82,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,7.5,85.1,1.175,12.63,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,8.5,78.6,1.272,12.63,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,9.5,71.2,1.404,12.63,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,10.5,63.2,1.581,12.63,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,18.5,95.3,1.05,35.43,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,20.5,91.8,1.09,35.43,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,22.5,86.8,1.153,35.43,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,24.5,80.2,1.247,35.43,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,6.5,87.4,1.144,11.29,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,7.5,80.5,1.241,11.29,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,8.5,72.3,1.383,11.29,,
-2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,9.5,63.2,1.582,11.29,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,7.5,21.4,4.668,5.45,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,8.5,13.8,7.27,5.45,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,9.5,8.5,11.825,5.45,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,10.5,5.0,20.003,5.45,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,18.5,43.1,2.318,18.01,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,20.5,31.2,3.204,18.01,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,22.5,21.4,4.675,18.01,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,24.5,13.9,7.189,18.01,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,6.5,72.6,1.377,8.91,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,7.5,61.9,1.617,8.91,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,8.5,50.7,1.971,8.91,,
-2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,9.5,40.1,2.494,8.91,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,7.5,76.6,1.305,10.96,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,8.5,68.1,1.468,10.96,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,9.5,59.1,1.693,10.96,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,10.5,50.0,2.001,10.96,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,18.5,91.4,1.095,31.24,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,20.5,85.9,1.164,31.24,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,22.5,78.8,1.269,31.24,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,24.5,70.2,1.425,31.24,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,6.5,87.1,1.149,11.21,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,7.5,80.1,1.249,11.21,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,8.5,71.7,1.394,11.21,,
-2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,9.5,62.5,1.599,11.21,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,7.5,47.5,2.104,7.66,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,8.5,36.7,2.725,7.66,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,9.5,27.3,3.657,7.66,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,10.5,19.7,5.077,7.66,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,18.5,80.3,1.245,25.76,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,20.5,71.1,1.406,25.76,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,22.5,60.8,1.646,25.76,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,24.5,49.9,2.002,25.76,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,6.5,43.8,2.282,6.34,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,7.5,31.6,3.163,6.34,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,8.5,21.7,4.616,6.34,,
-2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,9.5,14.2,7.061,6.34,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,7.5,91.8,1.09,14.76,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,8.5,87.5,1.143,14.76,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,9.5,82.3,1.216,14.76,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,10.5,76.2,1.313,14.76,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,18.5,93.8,1.067,33.47,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,20.5,89.4,1.118,33.47,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,22.5,83.5,1.197,33.47,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,24.5,76.0,1.315,33.47,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,6.5,93.1,1.075,13.03,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,7.5,88.6,1.129,13.03,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,8.5,82.8,1.208,13.03,,
-2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,9.5,75.7,1.32,13.03,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,7.5,50.9,1.966,7.96,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,8.5,40.0,2.5,7.96,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,9.5,30.4,3.293,7.96,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,10.5,22.3,4.482,7.96,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,18.5,80.6,1.241,25.86,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,20.5,71.5,1.399,25.86,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,22.5,61.2,1.635,25.86,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,24.5,50.4,1.985,25.86,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,6.5,56.1,1.783,7.29,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,7.5,43.6,2.293,7.29,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,8.5,32.4,3.087,7.29,,
-2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,9.5,23.0,4.342,7.29,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,7.5,79.7,1.255,11.49,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,8.5,71.8,1.392,11.49,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,9.5,63.3,1.58,11.49,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,10.5,54.5,1.836,11.49,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,18.5,74.1,1.349,23.93,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,20.5,63.6,1.573,23.93,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,22.5,52.4,1.908,23.93,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,24.5,41.4,2.415,23.93,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,6.5,85.7,1.167,10.91,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,7.5,78.2,1.278,10.91,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,8.5,69.5,1.44,10.91,,
-2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,9.5,60.0,1.668,10.91,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,7.5,74.8,1.338,10.67,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,8.5,65.9,1.517,10.67,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,9.5,56.6,1.766,10.67,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,10.5,47.4,2.109,10.67,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,18.5,98.2,1.018,43.0,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,20.5,96.6,1.035,43.0,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,22.5,94.0,1.064,43.0,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,24.5,90.2,1.109,43.0,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,6.5,87.9,1.138,11.4,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,7.5,81.2,1.232,11.4,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,8.5,73.1,1.368,11.4,,
-2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,9.5,64.1,1.56,11.4,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,7.5,69.7,1.435,9.97,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,8.5,60.0,1.665,9.97,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,9.5,50.3,1.988,9.97,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,10.5,41.0,2.439,9.97,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,18.5,88.3,1.133,29.21,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,20.5,81.6,1.226,29.21,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,22.5,73.3,1.365,29.21,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,24.5,63.7,1.57,29.21,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,6.5,25.6,3.908,5.01,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,7.5,16.0,6.258,5.01,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,8.5,9.4,10.617,5.01,,
-2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,9.5,5.3,18.978,5.01,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,7.5,97.2,1.029,18.72,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,8.5,95.4,1.048,18.72,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,9.5,93.0,1.075,18.72,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,10.5,89.9,1.113,18.72,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,18.5,98.8,1.012,46.58,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,20.5,97.7,1.024,46.58,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,22.5,95.7,1.045,46.58,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,24.5,92.7,1.078,46.58,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,6.5,99.2,1.008,19.4,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,7.5,98.5,1.015,19.4,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,8.5,97.4,1.027,19.4,,
-2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,9.5,95.6,1.046,19.4,,
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,7.5,93.5,1.07,15.59,16.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,8.5,89.9,1.112,15.59,16.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,9.5,85.4,1.171,15.59,16.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,escanteios,10.5,80.0,1.249,15.59,16.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,18.5,95.9,1.043,36.42,24.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,20.5,92.7,1.079,36.42,24.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,22.5,88.1,1.135,36.42,24.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes,24.5,82.0,1.219,36.42,24.0,0.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,6.5,94.7,1.056,13.82,12.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,7.5,91.1,1.098,13.82,12.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,8.5,86.2,1.16,13.82,12.0,1.0
+2026-12-02,215748,La Liga,Real Sociedad,Real Madrid,chutes_gol,9.5,80.2,1.247,13.82,12.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,7.5,85.1,1.175,12.63,12.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,8.5,78.6,1.272,12.63,12.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,9.5,71.2,1.404,12.63,12.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,escanteios,10.5,63.2,1.581,12.63,12.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,18.5,95.3,1.05,35.43,37.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,20.5,91.8,1.09,35.43,37.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,22.5,86.8,1.153,35.43,37.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes,24.5,80.2,1.247,35.43,37.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,6.5,87.4,1.144,11.29,9.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,7.5,80.5,1.241,11.29,9.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,8.5,72.3,1.383,11.29,9.0,1.0
+2026-12-02,209661,Premier League,Liverpool FC,Sunderland,chutes_gol,9.5,63.2,1.582,11.29,9.0,0.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,7.5,21.4,4.668,5.45,13.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,8.5,13.8,7.27,5.45,13.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,9.5,8.5,11.825,5.45,13.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,escanteios,10.5,5.0,20.003,5.45,13.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,18.5,43.1,2.318,18.01,33.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,20.5,31.2,3.204,18.01,33.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,22.5,21.4,4.675,18.01,33.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes,24.5,13.9,7.189,18.01,33.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,6.5,72.6,1.377,8.91,12.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,7.5,61.9,1.617,8.91,12.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,8.5,50.7,1.971,8.91,12.0,1.0
+2026-12-02,209658,Premier League,Chelsea,Crystal Palace,chutes_gol,9.5,40.1,2.494,8.91,12.0,1.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,7.5,76.6,1.305,10.96,10.0,1.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,8.5,68.1,1.468,10.96,10.0,1.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,9.5,59.1,1.693,10.96,10.0,1.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,escanteios,10.5,50.0,2.001,10.96,10.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,18.5,91.4,1.095,31.24,20.0,1.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,20.5,85.9,1.164,31.24,20.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,22.5,78.8,1.269,31.24,20.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes,24.5,70.2,1.425,31.24,20.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,6.5,87.1,1.149,11.21,4.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,7.5,80.1,1.249,11.21,4.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,8.5,71.7,1.394,11.21,4.0,0.0
+2026-12-02,209662,Premier League,Manchester City,Leeds United,chutes_gol,9.5,62.5,1.599,11.21,4.0,0.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,7.5,47.5,2.104,7.66,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,8.5,36.7,2.725,7.66,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,9.5,27.3,3.657,7.66,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,escanteios,10.5,19.7,5.077,7.66,10.0,0.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,18.5,80.3,1.245,25.76,29.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,20.5,71.1,1.406,25.76,29.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,22.5,60.8,1.646,25.76,29.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes,24.5,49.9,2.002,25.76,29.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,6.5,43.8,2.282,6.34,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,7.5,31.6,3.163,6.34,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,8.5,21.7,4.616,6.34,10.0,1.0
+2026-12-02,209660,Premier League,Hull City,Nottingham Forest,chutes_gol,9.5,14.2,7.061,6.34,10.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,7.5,91.8,1.09,14.76,15.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,8.5,87.5,1.143,14.76,15.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,9.5,82.3,1.216,14.76,15.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,escanteios,10.5,76.2,1.313,14.76,15.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,18.5,93.8,1.067,33.47,31.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,20.5,89.4,1.118,33.47,31.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,22.5,83.5,1.197,33.47,31.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes,24.5,76.0,1.315,33.47,31.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,6.5,93.1,1.075,13.03,8.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,7.5,88.6,1.129,13.03,8.0,1.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,8.5,82.8,1.208,13.03,8.0,0.0
+2026-12-02,602295,Coppa Italia,Como,Cremonese,chutes_gol,9.5,75.7,1.32,13.03,8.0,0.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,7.5,50.9,1.966,7.96,6.0,0.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,8.5,40.0,2.5,7.96,6.0,0.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,9.5,30.4,3.293,7.96,6.0,0.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,escanteios,10.5,22.3,4.482,7.96,6.0,0.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,18.5,80.6,1.241,25.86,30.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,20.5,71.5,1.399,25.86,30.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,22.5,61.2,1.635,25.86,30.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes,24.5,50.4,1.985,25.86,30.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,6.5,56.1,1.783,7.29,10.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,7.5,43.6,2.293,7.29,10.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,8.5,32.4,3.087,7.29,10.0,1.0
+2026-12-02,209657,Premier League,Brentford,Arsenal,chutes_gol,9.5,23.0,4.342,7.29,10.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,7.5,79.7,1.255,11.49,15.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,8.5,71.8,1.392,11.49,15.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,9.5,63.3,1.58,11.49,15.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,escanteios,10.5,54.5,1.836,11.49,15.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,18.5,74.1,1.349,23.93,28.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,20.5,63.6,1.573,23.93,28.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,22.5,52.4,1.908,23.93,28.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes,24.5,41.4,2.415,23.93,28.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,6.5,85.7,1.167,10.91,7.0,1.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,7.5,78.2,1.278,10.91,7.0,0.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,8.5,69.5,1.44,10.91,7.0,0.0
+2026-12-02,209655,Premier League,Aston Villa,Everton,chutes_gol,9.5,60.0,1.668,10.91,7.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,7.5,74.8,1.338,10.67,8.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,8.5,65.9,1.517,10.67,8.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,9.5,56.6,1.766,10.67,8.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,escanteios,10.5,47.4,2.109,10.67,8.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,18.5,98.2,1.018,43.0,28.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,20.5,96.6,1.035,43.0,28.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,22.5,94.0,1.064,43.0,28.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes,24.5,90.2,1.109,43.0,28.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,6.5,87.9,1.138,11.4,7.0,1.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,7.5,81.2,1.232,11.4,7.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,8.5,73.1,1.368,11.4,7.0,0.0
+2026-12-02,209656,Premier League,Bournemouth,Brighton & Hove Albion,chutes_gol,9.5,64.1,1.56,11.4,7.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,7.5,69.7,1.435,9.97,7.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,8.5,60.0,1.665,9.97,7.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,9.5,50.3,1.988,9.97,7.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,escanteios,10.5,41.0,2.439,9.97,7.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,18.5,88.3,1.133,29.21,25.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,20.5,81.6,1.226,29.21,25.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,22.5,73.3,1.365,29.21,25.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes,24.5,63.7,1.57,29.21,25.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,6.5,25.6,3.908,5.01,8.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,7.5,16.0,6.258,5.01,8.0,1.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,8.5,9.4,10.617,5.01,8.0,0.0
+2026-12-02,209663,Premier League,Newcastle United,Manchester United,chutes_gol,9.5,5.3,18.978,5.01,8.0,0.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,7.5,97.2,1.029,18.72,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,8.5,95.4,1.048,18.72,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,9.5,93.0,1.075,18.72,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,escanteios,10.5,89.9,1.113,18.72,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,18.5,98.8,1.012,46.58,23.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,20.5,97.7,1.024,46.58,23.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,22.5,95.7,1.045,46.58,23.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes,24.5,92.7,1.078,46.58,23.0,0.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,6.5,99.2,1.008,19.4,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,7.5,98.5,1.015,19.4,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,8.5,97.4,1.027,19.4,12.0,1.0
+2026-12-02,215745,La Liga,FC Barcelona,Atlético Madrid,chutes_gol,9.5,95.6,1.046,19.4,12.0,1.0
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,escanteios,7.5,74.7,1.338,10.67,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,escanteios,8.5,65.9,1.518,10.67,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,escanteios,9.5,56.6,1.767,10.67,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,escanteios,10.5,47.4,2.109,10.67,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes,18.5,84.8,1.179,27.48,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes,20.5,76.9,1.3,27.48,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes,22.5,67.6,1.48,27.48,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes,24.5,57.2,1.747,27.48,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes_gol,6.5,56.5,1.771,7.33,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes_gol,7.5,44.0,2.272,7.33,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes_gol,8.5,32.8,3.053,7.33,,
+2026-12-03,7371,Brasileirão Serie A,Remo,Corinthians,chutes_gol,9.5,23.4,4.284,7.33,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,escanteios,7.5,77.6,1.288,11.13,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,escanteios,8.5,69.4,1.442,11.13,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,escanteios,9.5,60.5,1.654,11.13,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,escanteios,10.5,51.5,1.943,11.13,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes,18.5,78.7,1.27,25.24,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes,20.5,69.2,1.446,25.24,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes,22.5,58.5,1.709,25.24,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes,24.5,47.6,2.101,25.24,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes_gol,6.5,63.1,1.586,7.91,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes_gol,7.5,51.0,1.96,7.91,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes_gol,8.5,39.5,2.53,7.91,,
+2026-12-03,7367,Brasileirão Serie A,Flamengo,Chapecoense,chutes_gol,9.5,29.4,3.403,7.91,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,escanteios,7.5,86.8,1.152,13.06,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,escanteios,8.5,80.8,1.237,13.06,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,escanteios,9.5,73.9,1.354,13.06,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,escanteios,10.5,66.2,1.509,13.06,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes,18.5,94.6,1.057,34.46,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes,20.5,90.7,1.102,34.46,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes,22.5,85.3,1.172,34.46,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes,24.5,78.3,1.277,34.46,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes_gol,6.5,77.1,1.297,9.47,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes_gol,7.5,67.2,1.488,9.47,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes_gol,8.5,56.6,1.767,9.47,,
+2026-12-03,7372,Brasileirão Serie A,Santos,Botafogo,chutes_gol,9.5,46.0,2.172,9.47,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,escanteios,7.5,62.6,1.597,9.13,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,escanteios,8.5,52.2,1.915,9.13,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,escanteios,9.5,42.2,2.37,9.13,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,escanteios,10.5,33.1,3.019,9.13,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes,18.5,70.5,1.418,23.02,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes,20.5,59.4,1.684,23.02,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes,22.5,47.9,2.087,23.02,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes,24.5,37.0,2.701,23.02,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes_gol,6.5,56.6,1.766,7.34,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes_gol,7.5,44.2,2.263,7.34,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes_gol,8.5,32.9,3.037,7.34,,
+2026-12-03,7373,Brasileirão Serie A,Vasco da Gama,Vitória,chutes_gol,9.5,23.5,4.257,7.34,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,escanteios,7.5,94.3,1.06,16.1,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,escanteios,8.5,91.1,1.097,16.1,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,escanteios,9.5,87.0,1.149,16.1,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,escanteios,10.5,82.1,1.218,16.1,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes,18.5,94.5,1.059,34.27,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes,20.5,90.5,1.105,34.27,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes,22.5,85.0,1.177,34.27,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes,24.5,77.9,1.284,34.27,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes_gol,6.5,79.6,1.256,9.83,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes_gol,7.5,70.3,1.422,9.83,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes_gol,8.5,60.1,1.664,9.83,,
+2026-12-03,7364,Brasileirão Serie A,Athletico,São Paulo,chutes_gol,9.5,49.7,2.012,9.83,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,escanteios,7.5,60.8,1.646,8.93,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,escanteios,8.5,50.2,1.991,8.93,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,escanteios,9.5,40.2,2.487,8.93,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,escanteios,10.5,31.2,3.201,8.93,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes,18.5,62.4,1.603,21.29,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes,20.5,50.4,1.985,21.29,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes,22.5,38.8,2.576,21.29,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes,24.5,28.5,3.503,21.29,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes_gol,6.5,40.8,2.454,6.11,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes_gol,7.5,28.8,3.475,6.11,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes_gol,8.5,19.3,5.185,6.11,,
+2026-12-03,7369,Brasileirão Serie A,Palmeiras,Coritiba,chutes_gol,9.5,12.3,8.119,6.11,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,escanteios,7.5,63.7,1.569,9.25,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,escanteios,8.5,53.4,1.872,9.25,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,escanteios,9.5,43.4,2.303,9.25,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,escanteios,10.5,34.3,2.917,9.25,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes,18.5,60.5,1.653,20.93,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes,20.5,48.4,2.068,20.93,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes,22.5,36.9,2.713,20.93,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes,24.5,26.8,3.733,20.93,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes_gol,6.5,37.2,2.688,5.85,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes_gol,7.5,25.6,3.903,5.85,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes_gol,8.5,16.7,5.981,5.85,,
+2026-12-03,7365,Brasileirão Serie A,Bahia,Atlético Mineiro,chutes_gol,9.5,10.4,9.629,5.85,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,escanteios,7.5,67.2,1.489,9.65,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,escanteios,8.5,57.2,1.748,9.65,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,escanteios,9.5,47.3,2.114,9.65,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,escanteios,10.5,38.0,2.629,9.65,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes,18.5,91.9,1.088,31.66,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes,20.5,86.7,1.153,31.66,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes,22.5,79.8,1.253,31.66,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes,24.5,71.5,1.4,31.66,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes_gol,6.5,85.3,1.173,10.82,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes_gol,7.5,77.6,1.288,10.82,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes_gol,8.5,68.8,1.455,10.82,,
+2026-12-03,7370,Brasileirão Serie A,Red Bull Bragantino,Fluminense,chutes_gol,9.5,59.1,1.691,10.82,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,escanteios,7.5,59.4,1.683,8.79,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,escanteios,8.5,48.8,2.051,8.79,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,escanteios,9.5,38.8,2.579,8.79,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,escanteios,10.5,29.9,3.345,8.79,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes,18.5,62.3,1.605,21.28,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes,20.5,50.3,1.989,21.28,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes,22.5,38.7,2.581,21.28,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes,24.5,28.5,3.512,21.28,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes_gol,6.5,33.3,3.004,5.57,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes_gol,7.5,22.2,4.496,5.57,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes_gol,8.5,14.1,7.111,5.57,,
+2026-12-03,7368,Brasileirão Serie A,Grêmio,Mirassol,chutes_gol,9.5,8.5,11.828,5.57,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,escanteios,7.5,78.9,1.267,11.35,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,escanteios,8.5,70.9,1.41,11.35,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,escanteios,9.5,62.2,1.607,11.35,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,escanteios,10.5,53.3,1.874,11.35,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes,18.5,91.0,1.098,30.97,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes,20.5,85.4,1.17,30.97,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes,22.5,78.2,1.279,30.97,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes,24.5,69.5,1.44,30.97,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes_gol,6.5,50.7,1.971,6.86,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes_gol,7.5,38.2,2.616,6.86,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes_gol,8.5,27.4,3.644,6.86,,
+2026-12-03,7366,Brasileirão Serie A,Cruzeiro,Internacional,chutes_gol,9.5,18.8,5.312,6.86,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,escanteios,7.5,99.1,1.01,22.86,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,escanteios,8.5,98.3,1.017,22.86,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,escanteios,9.5,97.3,1.028,22.86,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,escanteios,10.5,95.8,1.043,22.86,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes,18.5,90.8,1.102,30.75,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes,20.5,85.0,1.176,30.75,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes,22.5,77.6,1.288,30.75,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes,24.5,68.8,1.454,30.75,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes_gol,6.5,77.7,1.287,9.56,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes_gol,7.5,68.0,1.471,9.56,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes_gol,8.5,57.4,1.741,9.56,,
+2026-12-03,209664,Premier League,Tottenham Hotspur,Fulham,chutes_gol,9.5,46.9,2.131,9.56,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,escanteios,7.5,73.6,1.359,10.5,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,escanteios,8.5,64.5,1.55,10.5,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,escanteios,9.5,55.1,1.815,10.5,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,escanteios,10.5,45.9,2.18,10.5,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes,18.5,92.2,1.085,31.9,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes,20.5,87.1,1.148,31.9,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes,22.5,80.4,1.244,31.9,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes,24.5,72.1,1.387,31.9,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes_gol,6.5,92.7,1.079,12.88,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes_gol,7.5,88.0,1.136,12.88,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes_gol,8.5,82.0,1.219,12.88,,
+2026-12-03,602294,Coppa Italia,Juventus,Sassuolo,chutes_gol,9.5,74.8,1.337,12.88,,
